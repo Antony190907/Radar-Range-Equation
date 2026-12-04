@@ -8,7 +8,7 @@ To calculate the maximum range of a radar system and plot transmission power and
 
 The Radar Range Equation is a fundamental formula used in radar system design to determine the maximum distance at which a radar system can detect a target.
 
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/b9bd07ee-047f-4e9b-a69f-53f3c3d6e76a" />
+<<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/6e63535f-a36a-42bd-a05e-afb65c582890" />
 
 
 
