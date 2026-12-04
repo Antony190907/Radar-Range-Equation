@@ -9,9 +9,8 @@ To calculate the maximum range of a radar system and plot transmission power and
 The Radar Range Equation is a fundamental formula used in radar system design to determine the maximum distance at which a radar system can detect a target.
 
 The maximum range of a radar system is given by:
-### Maximum Radar Range (Rmax)
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/f6279593-33e6-4bf6-95e7-c0f22d4bff83" />
 
-Rmax = [(Pt × Gt × Gr × λ² × σ) / ((4π)³ × Pmin)]^(1/4)
 
 $$
 P_t = \frac{P_r (4\pi)^3 R^4}
