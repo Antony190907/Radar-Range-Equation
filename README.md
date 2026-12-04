@@ -63,29 +63,28 @@ Where:
    - Transmitted power (\(P_t\))
 3. Calculate the wavelength using:
 
-   $$
-   \lambda=\frac{c}{f}
-   $$
+$$
+\lambda=\frac{c}{f}
+$$
 
 4. Define the range values from 100 m to 10,000 m.
 5. Create the first function to calculate transmitted power (\(P_t\)) for different range values using:
-
-   $$
-   P_t=\frac{P_r(4\pi)^3R^4}{G^2\lambda^2\sigma}
-   $$
+$$
+P_t=\frac{P_r(4\pi)^3R^4}{G^2\lambda^2\sigma}
+$$
 
 6. Create the second function to calculate received power (\(P_r\)) for different range values using:
 
-   $$
-   P_r=\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3R^4}
-   $$
+$$
+P_r=\frac{P_tG^2\lambda^2\sigma}{(4\pi)^3R^4}
+$$
 
 7. Calculate the transmitted power and received power for all range values.
 8. Convert the calculated power values into decibels using:
 
-   $$
-   P(dB)=10\log_{10}(P)
-   $$
+$$
+P(dB)=10\log_{10}(P)
+$$
 
 9. Plot the transmitted power versus range graph.
 10. Plot the received power versus range graph using separate subplots.
