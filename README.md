@@ -10,7 +10,7 @@ The Radar Range Equation is a fundamental formula used in radar system design to
 
 The maximum range of a radar system is given by:
 $$
-R_{max} =\left[\frac{P_t G_t G_r \lambda^2 \sigma}{(4\pi)^3 P_{min}}\right]^{\frac{1}{4}}
+R_{\max} = \left(\frac{P_t G_t G_r \lambda^2 \sigma}{(4\pi)^3 P_{\min}}\right)^{1/4}
 $$
 
 $$
