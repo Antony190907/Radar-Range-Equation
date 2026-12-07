@@ -161,7 +161,8 @@ xgrid();
 
 # TABULATION
 
-<img width="2042" height="3438" alt="IMG_20261207_160019_edit_568388880941915 jpg" src="https://github.com/user-attachments/assets/2020cec2-6bd3-497a-b757-70ce70006b08" />
+<img width="3438" height="2042" alt="IMG_20261207_160019_edit_568388880941915 jpg" src="https://github.com/user-attachments/assets/f0facf80-abb7-4769-8575-db6a040adaf6" />
+
 
 
 # OUTPUT
