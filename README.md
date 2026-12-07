@@ -158,6 +158,12 @@ xgrid();
 
 
 ```
+
+# TABULATION
+
+<img width="2042" height="3438" alt="IMG_20261207_160019_edit_568388880941915 jpg" src="https://github.com/user-attachments/assets/2020cec2-6bd3-497a-b757-70ce70006b08" />
+
+
 # OUTPUT
 <img width="1365" height="720" alt="EXP-8_OUT" src="https://github.com/user-attachments/assets/0687ac43-be7a-4418-9717-dedfdfea158d" />
 
